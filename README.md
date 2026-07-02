@@ -1,7 +1,6 @@
 # 📈 Predictive Analytics Using Historical Data
 
 ## 📌 Overview
-
 This project demonstrates the complete predictive analytics workflow using the Rossmann Store Sales historical dataset. The objective is to analyze historical sales patterns, preprocess the data, build a machine learning model to forecast future sales, evaluate model performance, and visualize business insights.
 
 This project showcases practical data analytics and predictive modeling skills using Python and Jupyter Notebook.
